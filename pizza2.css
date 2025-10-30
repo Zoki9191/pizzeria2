@@ -50,7 +50,7 @@ body {
   justify-content: center;
   text-align: center;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
-    url("/modul-2/pizzeria/hero.jpg");
+    url("./hero.jpg");
   background-position: center;
   /* Bild wird möglichst vollständig angezeigt */
   background-size: cover;
@@ -169,7 +169,7 @@ body {
   margin: 3rem 0;
   padding: 2rem 0;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
-    url("/modul-2/pizzeria1/info.jpg");
+    url("./info.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
